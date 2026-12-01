@@ -5,7 +5,7 @@
 ![Kanban Board Screenshot](./assets/kanban-screenshot.png)
 
 [![CI](https://github.com/Hunter-Ryan-Bryant/Kanban-Board/actions/workflows/ci.yml/badge.svg)](https://github.com/Hunter-Ryan-Bryant/Kanban-Board/actions/workflows/ci.yml)
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat&logo=netlify)](https://board-assesment.netlify.app/)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat&logo=netlify)](https://kanban-board-hunter.netlify.app/)
 [![Supabase](https://img.shields.io/badge/Supabase-Integrated-3ecf8e?style=flat&logo=supabase)](https://supabase.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat)](LICENSE)
 
